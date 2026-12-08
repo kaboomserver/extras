@@ -16,14 +16,14 @@
         <dependency>
             <groupId>io.papermc.paper</groupId>
             <artifactId>paper-api</artifactId>
-            <version>26.2.build.84-stable</version>
+            <version>26.4.build.50-alpha</version>
             <scope>provided</scope>
         </dependency>
 
         <dependency>
             <groupId>com.github.oshi</groupId>
-            <artifactId>oshi-core</artifactId>
-            <version>6.9.0</version>
+            <artifactId>oshi-common</artifactId>
+            <version>7.7.2</version>
             <!-- This is a vanilla dependency, as of 1.20.4 -->
             <scope>provided</scope>
         </dependency>
