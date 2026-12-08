@@ -12,7 +12,7 @@ public final class FlatLayers {
                                final int height) {
         final var layer = new JsonObject();
 
-        layer.addProperty("block", blockType.asString());
+        layer.addProperty("block", blockType.key().asString());
         layer.addProperty("height", height);
 
         this.layers.add(layer);

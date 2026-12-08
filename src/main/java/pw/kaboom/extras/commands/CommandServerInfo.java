@@ -9,8 +9,9 @@ import org.bukkit.command.CommandExecutor;
 import org.bukkit.command.CommandSender;
 import org.jetbrains.annotations.Nullable;
 import org.jspecify.annotations.NonNull;
-import oshi.SystemInfo;
 import oshi.hardware.GraphicsCard;
+import oshi.spi.SystemInfoFactory;
+import oshi.spi.SystemInfoProvider;
 import pw.kaboom.extras.util.Utility;
 
 import java.lang.management.ManagementFactory;
@@ -25,7 +26,7 @@ public final class CommandServerInfo implements CommandExecutor {
         // just waste memory & won't be accessed outside construction
         // anyway.
 
-        final SystemInfo systemInfo = new SystemInfo();
+        final SystemInfoProvider systemInfo = SystemInfoFactory.create();
 
         // Unfortunately, we need to do something like this
         // because calls to getHardware may fail if the
